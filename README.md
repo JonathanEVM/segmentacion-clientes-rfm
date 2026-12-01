@@ -1,5 +1,7 @@
 # Segmentación de Clientes y Estrategia de Retención con RFM y K-Means
 
+Ver dashboard interactivo: https://segmentacion-clientes-rfm.onrender.com
+
 Análisis de comportamiento de compra sobre el dataset **Online Retail** (392,692 transacciones finales) aplicando métricas **RFM** (*Recency, Frequency, Monetary*), transformación logarítmica (`log1p`), estandarización y agrupamiento **K-Means (`k=4`)**. El **Clúster 0 (VIP)** concentra el **64.9% de los ingresos totales**, permitiendo priorizar retención, *cross-selling* y campañas de reactivación con base en datos.
 
 ---
